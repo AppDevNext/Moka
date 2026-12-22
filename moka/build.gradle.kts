@@ -8,7 +8,7 @@ android {
 
     defaultConfig {
         minSdk = 21
-        compileSdk = 36
+        compileSdk = 37
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         testInstrumentationRunnerArguments.putAll(
