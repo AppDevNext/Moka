@@ -7,7 +7,7 @@ android {
 
     defaultConfig {
         minSdk = 23
-        compileSdk = 36
+        compileSdk = 37
         targetSdk { version = release(36) }
 
         applicationId = "com.moka.app"
